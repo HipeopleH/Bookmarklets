@@ -45,6 +45,7 @@ javascript:(function() {
         var dx = rect.left - window.innerWidth / 2;
         var dy = rect.top - window.innerHeight / 2;
         var distance = Math.sqrt(dx*dx + dy*dy);
+        if (distance === 0) continue;
         var angle = Math.atan2(dy, dx);
         var force = 10000 / distance;
         var fx = Math.cos(angle) * force;
