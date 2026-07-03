@@ -11,5 +11,5 @@ javascript:(function(){
     document.body.style.backgroundColor = "magenta";
     document.body.style.color = "yellow";
     var audio = new Audio('https://www.myinstants.com/media/sounds/untitled_hG6mBU5.mp3');
-    audio.play();
+    audio.play().catch(function(e){ console.warn("Audio playback failed: " + e.message); });
 })();
