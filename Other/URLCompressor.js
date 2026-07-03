@@ -1,1 +1,1 @@
-javascript:void(open('http://tinyurl.com/create.php?url=%27+encodeURIComponent(location.href)))
+javascript:void(open('https://tinyurl.com/create.php?url=%27+encodeURIComponent(location.href)))
