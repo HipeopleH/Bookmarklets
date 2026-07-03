@@ -14,7 +14,7 @@ I'm Just Putting Them Here So Its Easier For People To Find Them And Use Them!
 This Bookmarklet Allows The User To Turn On Or Off
 Their Chrome Extensions.
 
-```javascript:void fetch(`https://raw.githubusercontent.com/3kh0/ext-remover/main/exploit.js`).then(d=>d.text()).then(eval);```
+```javascript:void(function(){var s=document.createElement('script');s.src='https://raw.githubusercontent.com/3kh0/ext-remover/main/exploit.js';s.onerror=function(){alert('Failed to load script.')};document.body.appendChild(s)})();```
 
 This One Requires You To Open It Twice In The Same Tab!
 
@@ -23,7 +23,7 @@ This One Requires You To Open It Twice In The Same Tab!
 This Bookmarklet Allows The User To Flood Their
 History With Whatever Tab They Are On.
 
-```javascript:var num=prompt("History flood amount:");done=false;x=window.location.href;for (var i=1; i<=num; i++){history.pushState(0, 0, i==num?x:i.toString());if(i==num){done=true}}if(done===true){alert("History flood successful! "+window.location.href+" now appears in your history "+num+(num==1?" time.":" times."))}```
+```javascript:var num=parseInt(prompt("History flood amount (max 10000):"),10);if(isNaN(num)||num<1){alert("Invalid number.")}else{if(num>10000){num=10000}var done=false;var x=window.location.href;for(var i=1;i<=num;i++){history.pushState(0,0,i==num?x:i.toString());if(i==num){done=true}}if(done===true){alert("History flood successful! "+window.location.href+" now appears in your history "+num+(num==1?" time.":" times."))}}```
 
 ### Tab Disguise
 ---
@@ -129,7 +129,7 @@ Removes All Cookies From That Site.
 ---
 Compresses Any URL
 
-```javascript:void(open('http://tinyurl.com/create.php?url=%27+encodeURIComponent(location.href)))```
+```javascript:void(open('https://tinyurl.com/create.php?url=%27+encodeURIComponent(location.href)))```
 
 
 
