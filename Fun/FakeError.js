@@ -1,4 +1,5 @@
 javascript:(function(){
+    var U = window.BookmarkletUtils;
     var errorMessages = [
         "Error: Server not found",
         "Error: Connection lost",
@@ -10,6 +11,5 @@ javascript:(function(){
     alert(randomError);
     document.body.style.backgroundColor = "magenta";
     document.body.style.color = "yellow";
-    var audio = new Audio('https://www.myinstants.com/media/sounds/untitled_hG6mBU5.mp3');
-    audio.play();
+    U.playAudio('https://www.myinstants.com/media/sounds/untitled_hG6mBU5.mp3');
 })();
