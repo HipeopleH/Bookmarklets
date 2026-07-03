@@ -1,0 +1,13 @@
+{
+  "name": "bookmarklets",
+  "version": "1.0.0",
+  "description": "A collection of browser bookmarklets with unit tests",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}
